@@ -1,6 +1,6 @@
 STUMILATING DNS USING CISCO PACKET TRACER
 
-DAY 7
+DAY 7 (24/07/24)
 1. set up one PC, two servers and one switch
 2. connect the one PC, two server to the switch 
 3. go to the PC> config> set the gateway and dns IP address
