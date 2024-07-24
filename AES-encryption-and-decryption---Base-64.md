@@ -1,6 +1,6 @@
 AES ENCRYPTION AND DECRYPTION 
 
-DAY1 (22/07/24)
+DAY 2 (22/07/24)
 
 1. open AES encryption in website 
 2. Enter the any name 
