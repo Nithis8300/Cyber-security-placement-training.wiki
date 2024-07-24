@@ -1,6 +1,6 @@
 **stimulating http protocol using cisco packet tracer**:
 
-DAY 6
+DAY 6 (23/07/24)
 1. Download and install the cisco packet tracer
 2. Setup three virtual computers
 3. Setup one switch and server
