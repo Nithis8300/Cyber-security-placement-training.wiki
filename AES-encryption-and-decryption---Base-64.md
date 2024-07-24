@@ -1,4 +1,7 @@
-22/07/24
+AES ENCRYPTION AND DECRYPTION 
+
+DAY1 (22/07/24)
+
 1: open AES encryption in website 
 2: Enter the any name 
 3: Enter 16 digit value and enter encryption 
