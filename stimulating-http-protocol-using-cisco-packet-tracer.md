@@ -1,3 +1,5 @@
+
+![Screenshot 2024-07-24 093947](https://github.com/user-attachments/assets/c05bdc79-8f40-4b20-b5ce-48b183746f79)
 **stimulating http protocol using cisco packet tracer**:
 
 DAY 6 (23/07/24)
