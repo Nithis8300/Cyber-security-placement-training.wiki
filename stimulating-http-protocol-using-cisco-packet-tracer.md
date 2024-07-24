@@ -1,4 +1,5 @@
 DAY 6
+
 Step1: Download and install the cisco packet tracer
 Step 2: Setup three virtual computers
 Step 3: Setup one switch and server
